@@ -13,13 +13,9 @@ or in case you want to add files selectively:
 this commenting is important for further references.  
 6. Switch to your local "develop" branch  
 `git checkout develop`  
-7. ~~8.~~ Once again do the procedure #1 so you can make sure there's no update on remote "develop".  
+7. Once again do the procedure #1 so you can make sure there's no update on remote "develop".  
 `git pull origin develop`  
-8. ~~7.~~ Merge the change in your working branch (Feature_XX) to your local develop.  
+8. Merge the change in your working branch (Feature_XX) to your local develop.  
 `git merge Feature_XX`  
 9. If there's no problem, push your local "develop" branch to the remote "develop".  
 `git push origin develop`  
-
-***
-edit on 10. Apr. 
-I exchanged procedure 7 & 8. I came to think it better to pull remote "develop" in local "develop" before merging local "develop" and "Feature_XX", since you don't have to merge your "Feature_XX" to possibly obsolete local "develop".
