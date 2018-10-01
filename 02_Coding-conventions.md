@@ -89,3 +89,11 @@ String someString; // no good
 ```C#
 string someString; // good
 ```
+- instead of using huge values, please consider to use followings:  
+
+```C#
+int.MaxValue
+int.MinValue
+double.MaxValue
+double.Minvalue
+```
