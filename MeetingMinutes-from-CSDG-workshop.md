@@ -19,8 +19,13 @@ BTL:
 - Mortise component is imlemented but have bugs
 
 Strucutral components
-
-
+- Karamba analysis component, is now calculating the model and adding/sorting the results to the structural assembly
+- Structural assembly has got now two extra dictionaries
+   1) element - force
+   2) element - utilization report
+- Utilization check component is checking all of the elements according to the EC5, it is full-filing above dictionaries with data
+- Utilization preview, should create color breps according to defined by user utilization level
+- Utilization report, is creating xml report.
 
 Next workshop(CSDG) is planned to be
 November 4-5-6
